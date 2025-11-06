@@ -1,0 +1,22 @@
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyD9GZpht238xYbHcCFmnKfQ1HaUwaQxOwM",
+  authDomain: "weanswer-dispatch.firebaseapp.com",
+  databaseURL: "https://weanswer-dispatch-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "weanswer-dispatch",
+  storageBucket: "weanswer-dispatch.firebasestorage.app",
+  messagingSenderId: "509546745607",
+  appId: "1:509546745607:web:31feb514cb746c5d3b3fa2",
+  measurementId: "G-3C2E9916KM"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
